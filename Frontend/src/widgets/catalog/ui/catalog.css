@@ -1,0 +1,15 @@
+.products-table{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    row-gap: 20px;
+    column-gap: 20px;
+}
+
+.catalog__pagination{
+    margin: 25px;
+    justify-content: center;
+}
+
+.filters-block{
+    margin-bottom: 15px;
+}

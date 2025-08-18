@@ -1,0 +1,18 @@
+.app_black{
+    --primary-color: #4DA6FF; /* Более яркий оттенок для акцентов */
+    --text-color: #E0E0E0;   /* Светлый текст для лучшей читаемости */
+    --heading-color: #FFFFFF; /* Белые заголовки */
+    --light-color: #A0A0A0;  /* Серый для второстепенного текста */
+    
+    --background-first-color: #121212; /* Основной фон */
+    --background-second-color: #1E1E1E; /* Вторичный фон */
+    --background-third-color: #252525; /* Третичный фон */
+    
+    --yellow-first-color: #FFD700; /* Яркий жёлтый для акцентов */
+    --yellow-second-color: #FFD700; 
+    
+    --white-color: #121212;  /* В тёмной теме "белый" - это тёмный фон */
+    --line-color: #3D3D3D;   /* Границы элементов */
+    --border-color: #2D2D2D; /* Границы карточек/блоков */
+
+}

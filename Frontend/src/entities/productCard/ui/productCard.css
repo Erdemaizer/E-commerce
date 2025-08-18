@@ -1,0 +1,28 @@
+.product-card{
+    border-radius: 16px;
+    border: var(--border-color) 1px solid;
+}
+
+.product-card:hover{
+    border-color: var(--primary-color);
+}
+
+.product-card__img{
+    width: 100%;
+    display: block;
+    border-radius: 25%;
+}
+
+.product-card__text{
+    padding: 15px;
+    border-top: 1px solid var(--border-color);
+    font-size: 14px;
+}
+
+.product-card__price{
+    font-weight: 350;
+}
+
+.product-card__name{
+    color: var(--color-light-gold);
+}

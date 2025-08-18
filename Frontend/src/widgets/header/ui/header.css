@@ -1,0 +1,40 @@
+.header{
+    padding: 20px 55px;
+    border-bottom: 0.5px solid var(--line-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__content{
+    display: flex;
+    flex-wrap: nowrap;
+    list-style-type: none;
+    gap: 35px;
+}
+
+.nav-link{
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.nav-link:hover{
+    color: var(--primary-color)
+}
+
+.menu{
+    display: flex;
+    gap: 10px;
+}
+
+.menu__button{
+    display: flex;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.menu__icon{
+    width: 36px;
+    height: 36px;
+}

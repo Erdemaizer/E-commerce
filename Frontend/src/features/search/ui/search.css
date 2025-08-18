@@ -1,0 +1,13 @@
+.search-form{
+    background-color: var(--background-third-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.search-form__input{
+    min-width: 350px;
+    max-width: min-content;
+}
